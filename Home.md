@@ -6,8 +6,9 @@
 |----|-------------------------------------|---------|--------|
 | 1  | Muhamad Darul Hadi Bin Zainal Abidin| 250624  | Leader |
 | 2  | Ahmad Afham Bin Noor Azizan         | 250634  | Member |
-| 3  | | 2506 | Member |
-| 4  | | 2506 | Member |
-| 5  | | 2506 | Member |
+| 3  | Nurshahifah Binti Yahya             | 250599  | Member |
+| 4  | Nur Fatin Nabilah Binti Norizan     | 250623  | Member |
+| 5  | Rahimah Binti Sahar                 | 250605  | Member |
 
-Link to our youtube video
+
+## Link to our youtube video
