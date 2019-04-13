@@ -1,7 +1,7 @@
 # Welcome to the Semput-Repo wiki!
 
 
-## Group members
+## Group members :
 
 | NO | NAME                                |MATRIC NO| ROLES  |
 |----|-------------------------------------|---------|--------|
@@ -12,4 +12,4 @@
 | 5  | Rahimah Binti Sahar                 | 250605  | Member |
 
 
-## Link to our youtube video
+## Link to our youtube video :
