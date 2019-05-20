@@ -1,3 +1,5 @@
+### Other reference :
+
 1. Javatpointcom. (2019). Wwwjavatpointcom. Retrieved 20 May, 2019, from https://www.javatpoint.com/java-string-format
 2. Stackoverflowcom. (2019). Stack Overflow. Retrieved 20 May, 2019, from https://stackoverflow.com/questions/49467456/problems-using-hashmap
 3. Programmingguide. (2019). Programmingguide. Retrieved 20 May, 2019, from https://programming.guide/java/list-of-java-exceptions.html
@@ -7,3 +9,9 @@
 7. Geeksforgeeksorg. (2018). GeeksforGeeks. Retrieved 20 May, 2019, from https://www.geeksforgeeks.org/killing-threads-in-java/
 8. Stackoverflowcom. (2019). Stack Overflow. Retrieved 20 May, 2019, from https://stackoverflow.com/questions/16455765/stop-thread-right-after-one-minute
 9. Wikipediaorg. (2019). Wikipediaorg. Retrieved 20 May, 2019, from https://en.wikipedia.org/wiki/Javadoc
+
+
+### Github reference :
+
+1. https://help.github.com/en/articles/configuring-a-publishing-source-for-github-pages
+2. https://github.com/ftctechnh/ftc_app/issues/195
