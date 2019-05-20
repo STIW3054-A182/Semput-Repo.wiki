@@ -15,3 +15,8 @@
 
 1. https://help.github.com/en/articles/configuring-a-publishing-source-for-github-pages
 2. https://github.com/ftctechnh/ftc_app/issues/195
+
+
+### IntelliJ reference :
+
+1. https://www.jetbrains.com/help/idea/working-with-code-documentation.html
