@@ -11,6 +11,3 @@
 | 4  | Nur Fatin Nabilah Binti Norizan     | 250623  | Member |
 | 5  | Rahimah Binti Sahar                 | 250605  | Member |
 | 6  | Nurhana binti Abd Wahab             | 246210  | Member |
-
-
-## Link to our youtube video :
